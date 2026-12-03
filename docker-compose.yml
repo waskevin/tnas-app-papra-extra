@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/papra-hq/papra:26.7.1-rootless
+    ports:
+      - "1221"
+    volumes:
+      - papra-data:/app/app-data
+    restart: unless-stopped
